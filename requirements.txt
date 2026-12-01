@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+opencv-python-headless
+pydicom
+torch
+torchvision
+
+scikit-learn

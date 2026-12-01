@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+model/
+data/
+output/
+.DS_Store
+.DS_Store?
+._*
